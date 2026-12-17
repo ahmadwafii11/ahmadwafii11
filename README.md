@@ -16,7 +16,7 @@ I focus on data processing, machine learning, and modern web development.
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![React-TS](https://shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=FFF&style=flat-square)
+![React-TS](https://shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=FFF)
 ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
 ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
@@ -43,6 +43,8 @@ I focus on data processing, machine learning, and modern web development.
 ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
 ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
 
+![Linux](https://img.shields.io/badge/Linux-FCC624.svg?style=for-the-badge&logo=linux&logoColor=black)
+
 
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.vercel.app/api?username=ahmadwafii11&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
@@ -58,7 +60,7 @@ I focus on data processing, machine learning, and modern web development.
 ---
 [![](https://visitcount.itsvg.in/api?id=ahmadwafii11&icon=0&color=0)](https://visitcount.itsvg.in)
 
-  ## 💰 You can help me by Donating
+  ## 💰 You can help me by donating
   [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/ahmadwafii11) 
 
   
